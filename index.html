@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Book Borrowing Tracker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      padding: 20px;
+    }
+    h2 {
+      color: #333;
+    }
+    .section {
+      background: white;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    pre {
+      background: #222;
+      color: #0f0;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>📚 Library Book Borrowing Tracker</h1>
+   <div class="section">
+    <h2>Enter Today’s Date</h2>
+    <label for="todayInput">Today:</label>
+    <input type="date" id="todayInput" />
+    <button onclick="runTracker()">Run Tracker</button>
+  </div>
+
+  <div class="section">
+    <h2>Output</h2>
+    <pre id="output"></pre>
+  </div>
+
+  <script src ="./library.js">
+   
+  </script>
+</body>
+</html>
